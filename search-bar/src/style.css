@@ -1,0 +1,73 @@
+/* page background */
+
+body {
+
+margin:0;
+
+font-family: Arial, Helvetica, sans-serif;
+
+background: linear-gradient(135deg,#2c5484,#5d773d);
+
+min-height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+}
+
+/* main container */
+
+.container{
+
+width:600px;
+
+background:white;
+
+padding:35px;
+
+border-radius:12px;
+
+box-shadow:0 10px 30px rgba(0,0,0,0.15);
+
+}
+
+/* title */
+
+h1{
+
+text-align:center;
+
+margin-bottom:25px;
+
+}
+
+/* search input */
+
+.search-bar input{
+
+width:100%;
+
+padding:14px;
+
+font-size:16px;
+
+border-radius:8px;
+
+border:1px solid #ccc;
+
+outline:none;
+
+transition:0.2s;
+
+}
+
+.search-bar input:focus{
+
+border-color:#4f7cff;
+
+box-shadow:0 0 0 3px rgba(79,124,255,0.15);
+
+}
